@@ -6,7 +6,7 @@ import SiteNav from './components/SiteNav.vue'
   <div class="page">
     <header class="site-header">
       <h1>The Uncanny Internet</h1>
-      <p class="tagline">something about early creepy youtube</p>
+      <p class="tagline">description of something about early creepy youtube</p>
     </header>
 
     <SiteNav />
