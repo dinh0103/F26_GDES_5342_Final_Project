@@ -16,13 +16,13 @@ const videos = [
   },
   {
     title: 'Slender Man',
-    category: 'Scary on Purpose',
+    category: 'Intentional Horror',
     image: slenderman,
     alt: 'Slender Man thumbnail',
   },
   {
     title: "Don't Hug Me I'm Scared",
-    category: 'Rabbit Hole',
+    category: 'Unsettling',
     image: dhmis,
     alt: "Screenshot from Don't Hug Me I'm Scared",
   },
@@ -101,7 +101,7 @@ button {
   cursor: pointer;
 }
 button:hover {
-  background: var(--pink);
+  background: var(--cream);
 }
 button:active {
   box-shadow: none;

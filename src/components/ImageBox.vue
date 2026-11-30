@@ -16,26 +16,27 @@ defineProps({
 
 <style scoped>
 .image-box {
-  max-width: 320px;
+  max-width: 560px;
   margin: 1rem auto;
   padding: 0.5rem;
   background: var(--cream);
   border: 2px solid var(--ink);
   box-shadow: 4px 4px 0 var(--ink);
 }
-img,
-.placeholder {
+img {
   display: block;
   width: 100%;
-  aspect-ratio: 4 / 3;
-  object-fit: cover;
+  height: auto;
   border: 2px solid var(--ink);
 }
 .placeholder {
   display: flex;
   align-items: center;
   justify-content: center;
+  width: 100%;
+  aspect-ratio: 16 / 10;
   background: var(--bg);
+  border: 2px solid var(--ink);
   font-family: var(--font-pixel);
   font-size: 1.2rem;
 }

@@ -1,13 +1,15 @@
 <script setup>
-import WindowFrame from '@/components/WindowFrame.vue'
-import ImageBox from '@/components/ImageBox.vue'
-import uncanny from '@/assets/uncanny.jpg'
+import WindowFrame from '../components/WindowFrame.vue'
+import ImageBox from '../components/ImageBox.vue'
+import SpoilerBox from '../components/SpoilerBox.vue'
+
+import uncanny from '../assets/uncanny.jpg'
+import scary1 from '../assets/scary1.jpg'
 </script>
 
 <template>
-  <h2>The Beginning</h2>
 
-  <WindowFrame title="the_early_youtube_era.txt">
+  <WindowFrame title="the_beginning.txt">
     <h3>The Early YouTube Era</h3>
     <p>
       YouTube started in 2005, created by three former PayPal employees. The first video
@@ -44,7 +46,21 @@ import uncanny from '@/assets/uncanny.jpg'
       differences start to feel wrong instead of charming.
     </p>
 
-    <ImageBox :image="uncanny" alt="a chart about what's uncanny" caption="fig. 1: something is off" />
+    <div class="image-row">
+      <div class="row-item">
+        <ImageBox
+            :image="uncanny"
+            alt="Chart of the uncanny valley"
+            caption="Uncanny Valley Chart"
+        />
+      </div>
+
+      <div class="row-item">
+        <SpoilerBox label="Example">
+          <img :src="scary1" alt="uncanny doll" class="spoiler-img" />
+        </SpoilerBox>
+      </div>
+    </div>
 
     <p>
       That is why dolls, puppets, toys, and mechanical movements can be so unsettling.
@@ -60,3 +76,29 @@ import uncanny from '@/assets/uncanny.jpg'
     </p>
   </WindowFrame>
 </template>
+
+<style scoped>
+.image-row {
+  display: grid;
+  grid-template-columns: 1fr;
+  gap: 1rem;
+  align-items: start;
+}
+
+.row-item :deep(.spoiler-body) {
+  padding: 0;
+}
+
+.spoiler-img {
+  display: block;
+  width: 100%;
+  aspect-ratio: 16 / 10;
+  object-fit: cover;
+}
+
+@media (min-width: 700px) {
+  .image-row {
+    grid-template-columns: 1fr 1fr;
+  }
+}
+</style>
