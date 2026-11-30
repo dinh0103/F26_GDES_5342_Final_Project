@@ -30,7 +30,7 @@ defineProps({
 .category {
   font-family: var(--font-pixel);
   font-size: 1.1rem;
-  color: var(--teal-dark);
+  color: var(--red);
   margin: 0;
 }
 h3 {

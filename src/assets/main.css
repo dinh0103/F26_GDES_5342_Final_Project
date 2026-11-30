@@ -1,10 +1,10 @@
 :root {
-  --cream: #e8e4d0;
-  --teal: #6f8f8a;
-  --teal-dark: #46615e;
-  --pink: #c98f8a;
-  --ink: #232826;
-  --bg: #a8b0a0;
+  --cream: #ffffff;
+  --teal: #5f72c9;
+  --teal-dark: #34439a;
+  --red: #e03a3a;
+  --ink: #14141f;
+  --bg: #8a9be0;
 
   --font-pixel: 'VT323', 'Courier New', monospace;
   --font-body: 'Inter', system-ui, sans-serif;
