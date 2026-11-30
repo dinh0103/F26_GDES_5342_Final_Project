@@ -5,7 +5,7 @@ import SiteNav from './components/SiteNav.vue'
 <template>
   <div class="page">
     <header class="site-header">
-      <h1>The Uncanny Internet</h1>
+      <h1>Early Strange Side of Youtube</h1>
       <p class="tagline">description of something about early creepy youtube</p>
     </header>
 
@@ -20,3 +20,7 @@ import SiteNav from './components/SiteNav.vue'
     </footer>
   </div>
 </template>
+
+<script scoped>
+
+</script>
