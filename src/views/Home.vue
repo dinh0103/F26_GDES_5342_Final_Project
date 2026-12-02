@@ -13,18 +13,21 @@ const videos = [
     category: 'Accidental Horror',
     image: fantastic,
     alt: 'Screenshot from I Feel Fantastic',
+    link: 'https://www.youtube.com/watch?v=6VVyVXz-drQ',
   },
   {
     title: 'Slender Man',
     category: 'Intentional Horror',
     image: slenderman,
-    alt: 'Slender Man thumbnail',
+    alt: 'Slender Man image',
+    link: 'https://youtu.be/agqLu2vuO4I?si=2tsdPcoGXqlccKC-',
   },
   {
     title: "Don't Hug Me I'm Scared",
     category: 'Unsettling',
     image: dhmis,
     alt: "Screenshot from Don't Hug Me I'm Scared",
+    link: 'https://youtu.be/9C_HReR_McQ?si=9S8jGYNMJsK0VhNE',
   },
 ]
 
@@ -59,6 +62,7 @@ function prev() {
           :category="current.category"
           :image="current.image"
           :alt="current.alt"
+          :link="current.link"
       />
 
       <div class="controls">

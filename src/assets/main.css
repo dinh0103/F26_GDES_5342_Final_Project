@@ -2,6 +2,7 @@
   --cream: #ffffff;
   --teal: #5f72c9;
   --teal-dark: #34439a;
+  --pink: #ff6b6b;
   --red: #e03a3a;
   --ink: #14141f;
   --bg: #8a9be0;
@@ -36,6 +37,24 @@ h1 {
   color: var(--cream);
   text-shadow: 3px 3px 0 var(--ink);
 }
+
+h2,
+h3 {
+  margin: 0 0 0.5rem;
+}
+
+p {
+  margin: 0 0 0.75rem;
+}
+
+.content > :first-child {
+  margin-top: 0;
+}
+
+.content > :last-child {
+  margin-bottom: 0;
+}
+
 .page {
   max-width: 860px;
   margin: 0 auto;
