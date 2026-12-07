@@ -16,7 +16,7 @@ import SiteNav from './components/SiteNav.vue'
     </main>
 
     <footer class="site-footer">
-      <p>Not affiliated with YouTube</p>
+
     </footer>
   </div>
 </template>

@@ -1,9 +1,13 @@
 <script setup>
 
+import WindowFrame from "@/components/WindowFrame.vue";
 </script>
 
 <template>
-  <h2>The Mysteries</h2>
+
+  <WindowFrame title="mystery1.txt">
+    <h3>The Mysteries</h3>
+  </WindowFrame>
 </template>
 
 <style scoped>

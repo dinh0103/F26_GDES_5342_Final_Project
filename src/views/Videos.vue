@@ -1,5 +1,5 @@
 <script setup>
-import WindowFrame from '../components/WindowFrame.vue'
+import WindowFrame from '@/components/WindowFrame.vue'
 import slenderman1 from "@/assets/slenderman1.png";
 import ImageBox from "@/components/ImageBox.vue";
 </script>
@@ -8,6 +8,7 @@ import ImageBox from "@/components/ImageBox.vue";
 
   <WindowFrame title="accidental_horror.txt">
     <h3>Accidental Horror</h3>
+
     <p>
       Not every creepy video was made to scare anyone. Some were made as jokes, art
       projects, or just something to share, and the creepy part came later from the way
@@ -15,7 +16,11 @@ import ImageBox from "@/components/ImageBox.vue";
       enough to change how a whole video feels.
     </p>
 
+  </WindowFrame>
+
+  <WindowFrame title="case_study1.txt">
     <h3 id="i-feel-fantastic">Case Study: I Feel Fantastic</h3>
+
     <p>
       "I Feel Fantastic" is a short video of an animatronic mannequin named Tara the
       Android, who sings a repeating line about feeling fantastic while her arms jerk and
@@ -23,6 +28,7 @@ import ImageBox from "@/components/ImageBox.vue";
       musician, as a music video in 2004. He presented Tara as an attempt at the first pop
       star android, and it was not meant to be a horror video.
     </p>
+
     <p>
       In 2009, five years after it was made, a YouTube user named Creepyblog re-uploaded
       part of it with no explanation under the title "I Feel Fantastic." The longer original
@@ -30,6 +36,7 @@ import ImageBox from "@/components/ImageBox.vue";
       They began asking who made it and why, and the video became popular in the early
       2010s.
     </p>
+
     <p>
       The most popular theory was that the creator was a murderer who dressed Tara in his
       victims' clothes. A researcher named Yitzi Litt tracked down the original DVD and
@@ -37,6 +44,7 @@ import ImageBox from "@/components/ImageBox.vue";
       to a single forum thread. The real story is a music video that lost its context,
       which is exactly how an ordinary video can become internet horror.
     </p>
+
     <p class="source">
       Source:
       <a
@@ -46,10 +54,12 @@ import ImageBox from "@/components/ImageBox.vue";
       >Yitzi Litt, "The story behind I Feel Fantastic, Tara The Singing Android, and John
         Bergeron" (Medium, 2020)</a>
     </p>
+
   </WindowFrame>
 
-  <WindowFrame title="intentional_horror.txt">
+  <WindowFrame title="intentionality.txt">
     <h3>Intentional Horror</h3>
+
     <p>
       Other videos were made on purpose to scare or unsettle people. Some told horror
       stories in a style that looked like real footage, and others used bright, friendly
@@ -58,7 +68,12 @@ import ImageBox from "@/components/ImageBox.vue";
       realize it was fiction.
     </p>
 
+  </WindowFrame>
+
+  <WindowFrame title="popular_creepypasta.txt">
+
     <h3 id="slender-man">Slender Man / Marble Hornets</h3>
+
     <p>
       Slender Man began in June 2009 on the Something Awful forums, a comedy site. A user
       named Eric Knudsen, posting as Victor Surge, entered a Photoshop contest where people
@@ -66,6 +81,7 @@ import ImageBox from "@/components/ImageBox.vue";
       faceless figure in the background, along with invented quotes from unknown
       photographers that made the images look like old evidence.
     </p>
+
     <p>
       The character spread fast. Other forum users added their own photos and stories, and
       the legend soon reached other sites like 4chan. On June 20, 2009, only ten days after
@@ -75,6 +91,7 @@ import ImageBox from "@/components/ImageBox.vue";
       is following them. The series ran until 2014 and helped turn Slender Man from a single
       image into a full story.
     </p>
+
     <p>
       Forum users also invented fake history, like a supposed old German legend, to make him
       seem much older than he was. Knudsen himself has said that most of those claims about
@@ -84,7 +101,7 @@ import ImageBox from "@/components/ImageBox.vue";
     <ImageBox
         :image="slenderman1"
         alt="slenderman"
-        caption="Often seen in the woods"
+        caption="ooo spooky in the trees.. he is john slender man collect his pages"
     />
 
     <p class="source">
@@ -92,15 +109,19 @@ import ImageBox from "@/components/ImageBox.vue";
       <a href="https://en.wikipedia.org/wiki/Slender_Man" target="_blank" rel="noopener">Wikipedia</a>,
       <a href="https://www.snopes.com/slenderman/" target="_blank" rel="noopener">Snopes</a>
     </p>
+  </WindowFrame>
+
+  <WindowFrame title="unsettling.txt">
 
     <h3 id="dhmis">Don't Hug Me I'm Scared</h3>
 
     <p>
-      Don't Hug Me I'm Scared is a British puppet web series created by Becky Sloan and
+      DHMIS is a British puppet web series created by Becky Sloan and
       Joseph Pelling, who met at Kingston University. They made the first episode in their
       free time with no budget, and six short episodes were posted on YouTube between July
       2011 and June 2016.
     </p>
+
     <p>
       Each episode starts like a children's show, with colorful puppets similar to the ones
       on Sesame Street or the Muppets. Three main characters, Red Guy, Yellow Guy, and Duck,
@@ -109,6 +130,7 @@ import ImageBox from "@/components/ImageBox.vue";
       other and build a larger story in the background, which is part of why fans analyzed
       them so closely.
     </p>
+
     <p class="source">
       Source:
       <a href="https://en.wikipedia.org/wiki/Don%27t_Hug_Me_I%27m_Scared" target="_blank" rel="noopener">Wikipedia</a>
@@ -122,6 +144,5 @@ import ImageBox from "@/components/ImageBox.vue";
   font-size: 0.85rem;
   margin-top: 1rem;
   padding-top: 0.5rem;
-  border-top: 2px dashed var(--ink);
 }
 </style>

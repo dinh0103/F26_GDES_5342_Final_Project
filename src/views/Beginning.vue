@@ -1,10 +1,10 @@
 <script setup>
-import WindowFrame from '../components/WindowFrame.vue'
-import ImageBox from '../components/ImageBox.vue'
-import SpoilerBox from '../components/SpoilerBox.vue'
+import WindowFrame from '@/components/WindowFrame.vue'
+import ImageBox from '@/components/ImageBox.vue'
+import SpoilerBox from '@/components/SpoilerBox.vue'
 
-import uncanny from '../assets/uncanny.jpg'
-import scary1 from '../assets/scary1.jpg'
+import uncanny from '@/assets/uncanny.jpg'
+import scary1 from '@/assets/scary1.jpg'
 </script>
 
 <template>

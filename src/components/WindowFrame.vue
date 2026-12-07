@@ -5,15 +5,19 @@ defineProps({
 </script>
 
 <template>
+
   <section class="window">
+
     <div class="titlebar">
       <span>{{ title }}</span>
-      <span class="buttons" aria-hidden="true"><i></i><i></i><i></i></span>
     </div>
+
     <div class="content">
       <slot />
     </div>
+
   </section>
+
 </template>
 
 <style scoped>
@@ -23,6 +27,7 @@ defineProps({
   box-shadow: 5px 5px 0 var(--ink);
   margin-bottom: 1.5rem;
 }
+
 .titlebar {
   display: flex;
   justify-content: space-between;
@@ -34,16 +39,7 @@ defineProps({
   font-family: var(--font-pixel);
   font-size: 1.25rem;
 }
-.buttons {
-  display: flex;
-  gap: 4px;
-}
-.buttons i {
-  width: 12px;
-  height: 12px;
-  background: var(--cream);
-  border: 2px solid var(--ink);
-}
+
 .content {
   padding: 1rem 1.25rem;
 }

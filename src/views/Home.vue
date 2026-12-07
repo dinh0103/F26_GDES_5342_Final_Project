@@ -1,11 +1,11 @@
 <script setup>
 import { ref, computed } from 'vue'
-import WindowFrame from '../components/WindowFrame.vue'
-import VideoCard from '../components/VideoCard.vue'
+import WindowFrame from '@/components/WindowFrame.vue'
+import VideoCard from '@/components/VideoCard.vue'
 
-import fantastic from '../assets/thumbs/fantastic.png'
-import slenderman from '../assets/thumbs/slenderman.jpg'
-import dhmis from '../assets/thumbs/dhmis.jpg'
+import fantastic from '@/assets/thumbs/fantastic.png'
+import slenderman from '@/assets/thumbs/slenderman.jpg'
+import dhmis from '@/assets/thumbs/dhmis.jpg'
 
 const videos = [
   {
@@ -44,6 +44,7 @@ function prev() {
 
 <template>
   <div class="home-layout">
+
     <WindowFrame title="welcome.txt">
       <h2>Welcome to my website!</h2>
       <p>
@@ -70,6 +71,7 @@ function prev() {
         <span class="count">{{ index + 1 }} / {{ videos.length }}</span>
         <button @click="next" aria-label="Next video">next &raquo;</button>
       </div>
+
     </WindowFrame>
   </div>
 </template>
