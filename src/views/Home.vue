@@ -46,7 +46,7 @@ function prev() {
   <div class="home-layout">
 
     <WindowFrame title="welcome.txt">
-      <h2>hi</h2>
+      <h2>Hello!</h2>
       <p>
         When I was a kid I watched a lot of creepy stuff online.
         Weird videos, strange games, the kind of thing people would pass around and talk about.
