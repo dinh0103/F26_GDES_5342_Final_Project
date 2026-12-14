@@ -1,8 +1,8 @@
 <script setup>
 import WindowFrame from '@/components/WindowFrame.vue'
 
-import slenderman from '@/assets/thumbs/slenderman.jpg'
-import chica from '@/assets/chica.jpg'
+import slenderman from '@/assets/images/slenderman.jpg'
+import chica from '@/assets/images/chica.jpg'
 </script>
 
 <template>
@@ -25,7 +25,7 @@ import chica from '@/assets/chica.jpg'
 
         <p class="source">
           Watch:
-          <a href="https://youtu.be/agqLu2vuO4I?si=2tsdPcoGXqlccKC-" target="_blank" rel="noopener">Slender: The Eight Pages on YouTube</a>
+          <a href="https://youtu.be/agqLu2vuO4I?si=2tsdPcoGXqlccKC-" target="_blank" rel="noopener">Slender: The Eight Pages Jumpscare</a>
         </p>
       </div>
     </div>
@@ -49,7 +49,7 @@ import chica from '@/assets/chica.jpg'
 
         <p class="source">
           Watch:
-          <a href="https://youtu.be/RP4UTOek0-Y?si=qOSw6EufaAB_M4gZ" target="_blank" rel="noopener">Five Nights at Freddy's on YouTube</a>
+          <a href="https://youtu.be/RP4UTOek0-Y?si=qOSw6EufaAB_M4gZ" target="_blank" rel="noopener">Five Nights at Freddy's Trailer</a>
         </p>
       </div>
     </div>

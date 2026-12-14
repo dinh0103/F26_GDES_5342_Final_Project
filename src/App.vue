@@ -5,8 +5,8 @@ import SiteNav from './components/SiteNav.vue'
 <template>
   <div class="page">
     <header class="site-header">
-      <h1>Nostalgic Early Creepy Things on the Web</h1>
-      <p class="tagline">a mini archive of creepy things that stuck to me growing up</p>
+      <h1>Nostalgic Early Creepy Things</h1>
+      <p class="tagline">a mini archive of fun stuff</p>
     </header>
 
     <div class="layout">

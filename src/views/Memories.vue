@@ -12,7 +12,7 @@ function post() {
 </script>
 
 <template>
-  <WindowFrame title="your_memories.txt">
+  <WindowFrame title="nostalgia">
     <h3>Your Memories</h3>
     <p>
       What video or game scared you as a kid? Where did you watch it, and who were you
@@ -32,7 +32,20 @@ function post() {
     </div>
 
     <p v-if="posted" class="thanks">Thanks for sharing. 67</p>
+
+    <div class="memories">
+    <div class="memory">
+      <p>"sonic.exe"</p>
+    </div>
+    <div class="memory">
+      <p>"alien sightings or bigfoot"</p>
+    </div>
+    <div class="memory">
+      <p>"does dr.nowhere count"</p>
+    </div>
+  </div>
   </WindowFrame>
+
 </template>
 
 <style scoped>
@@ -71,6 +84,31 @@ button:hover {
 button:active {
   box-shadow: none;
   transform: translate(3px, 3px);
+}
+
+.memories {
+  display: grid;
+  grid-template-columns: repeat(auto-fill, minmax(180px, 1fr));
+  gap: 12px;
+  margin-top: 20px;
+}
+
+.memory {
+  background: #fffaf0;
+  color: var(--ink);
+  border: 2px solid var(--ink);
+  box-shadow: 3px 3px 0 var(--ink);
+  padding: 12px;
+  font-size: 0.9rem;
+}
+
+.memory p {
+  margin: 0 0 8px;
+}
+
+.memory span {
+  font-size: 0.8rem;
+  opacity: 0.7;
 }
 
 .note {

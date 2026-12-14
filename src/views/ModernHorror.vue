@@ -1,13 +1,14 @@
 <script setup>
 import WindowFrame from '@/components/WindowFrame.vue'
 
-import backrooms from "@/assets/backrooms.png";
-import oldestview from "@/assets/oldest_view.jpg"
+import backrooms from "@/assets/images/backrooms.png";
+import oldestview from "@/assets/images/oldest_view.jpg"
 </script>
 
 <template>
   <WindowFrame title="modern_horror">
     <h3>Modern Horror</h3>
+
     <p>
       Early YouTube was only the start. Internet horror kept going after the blurry webcam
       uploads, and a lot of the newer stuff still borrows from them: grainy footage, no

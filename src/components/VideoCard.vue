@@ -10,8 +10,6 @@ defineProps({
 
 <template>
   <article class="card">
-    <p class="category">{{ category }}</p>
-    <h3>{{ title }}</h3>
 
     <component
         :is="link ? 'a' : 'div'"

@@ -1,9 +1,9 @@
 <script setup>
 import WindowFrame from '@/components/WindowFrame.vue'
 
-import fantastic from '@/assets/thumbs/fantastic.png'
-import slenderman from '@/assets/thumbs/slenderman.jpg'
-import dhmis from '@/assets/thumbs/dhmis.jpg'
+import fantastic from '@/assets/images/fantastic.png'
+import slenderman from '@/assets/images/slenderman.jpg'
+import dhmis from '@/assets/images/dhmis.jpg'
 </script>
 
 <template>
@@ -35,7 +35,7 @@ import dhmis from '@/assets/thumbs/dhmis.jpg'
 
         <p class="source">
           Watch:
-          <a href="https://www.youtube.com/watch?v=6VVyVXz-drQ" target="_blank" rel="noopener">I Feel Fantastic on YouTube</a>
+          <a href="https://www.youtube.com/watch?v=6VVyVXz-drQ" target="_blank" rel="noopener">I Feel Fantastic</a>
         </p>
       </div>
     </div>
@@ -68,7 +68,7 @@ import dhmis from '@/assets/thumbs/dhmis.jpg'
 
         <p class="source">
           Watch:
-          <a href="https://youtu.be/9C_HReR_McQ?si=9S8jGYNMJsK0VhNE" target="_blank" rel="noopener">Don't Hug Me I'm Scared on YouTube</a>
+          <a href="https://youtu.be/9C_HReR_McQ?si=9S8jGYNMJsK0VhNE" target="_blank" rel="noopener">Don't Hug Me I'm Scared Episode 1</a>
         </p>
 
       </div>
@@ -103,7 +103,6 @@ import dhmis from '@/assets/thumbs/dhmis.jpg'
     </p>
   </WindowFrame>
 
-  <windowFrame title="guess">So which ones were unintentional?</windowFrame>
 </template>
 
 <style scoped>

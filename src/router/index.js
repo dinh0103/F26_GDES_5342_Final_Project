@@ -7,6 +7,7 @@ import ModernHorror from '../views/ModernHorror.vue'
 import Legacy from '../views/Legacy.vue'
 import Memories from '../views/Memories.vue'
 import Sources from '../views/Sources.vue'
+import HonorableMentions from "@/views/HonorableMentions.vue";
 
 const router = createRouter({
   history: createWebHashHistory(import.meta.env.BASE_URL),
@@ -33,7 +34,7 @@ const router = createRouter({
 
     { path: '/honorable-mentions',
       name: 'honorable-mentions',
-      component: HonorableMentions}
+      component: HonorableMentions},
 
     { path: '/modern-horror',
       name: 'modern-horror',

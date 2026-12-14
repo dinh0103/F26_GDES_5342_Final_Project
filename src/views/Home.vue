@@ -3,9 +3,9 @@ import { ref, computed } from 'vue'
 import WindowFrame from '@/components/WindowFrame.vue'
 import VideoCard from '@/components/VideoCard.vue'
 
-import fantastic from '@/assets/thumbs/fantastic.png'
-import slenderman from '@/assets/thumbs/slenderman.jpg'
-import dhmis from '@/assets/thumbs/dhmis.jpg'
+import fantastic from '@/assets/images/fantastic.png'
+import slenderman from '@/assets/images/slenderman.jpg'
+import dhmis from '@/assets/images/dhmis.jpg'
 
 const videos = [
   {
@@ -46,13 +46,28 @@ function prev() {
   <div class="home-layout">
 
     <WindowFrame title="welcome.txt">
-      <h2>Welcome to my website!</h2>
+      <h2>hi</h2>
       <p>
-        When I was a kid I watched a lot of creepy stuff online. Weird videos, strange games, the kind of thing people would pass around and talk about. Some of it was made to be scary, and some of it was just normal stuff that got weird once people started making up stories about it.
+        When I was a kid I watched a lot of creepy stuff online.
+        Weird videos, strange games, the kind of thing people would pass around and talk about.
+        Some of it was made to be scary, and some of it was just normal stuff that got weird once people started making up stories about it.
       </p>
 
       <p>
-        I watched way more of it than I probably should have, and some of it still creeps me out a little. So I made this site to keep track of some of them with mini dives into each! (especially since my memory sucks)
+        I watched way more of it than I probably should have,
+        and some of it still creeps me out a little. I didn't really think about it much after that.
+      </p>
+
+      <p>
+        Then a while ago I was talking with some friends about old internet stuff,
+        and we started bringing up the videos and games we used to be scared of.
+        Half of them I'd completely forgotten about, and some of them we couldn't even find anymore.
+        It was fun trying to remember the details and figure out what was real and what was just something people said.
+      </p>
+
+      <p>
+        That's where the idea for this site came from. I wanted somewhere to keep track of a good chunk of it:
+        the videos, the games, and the stories that came with them, before more of it gets lost.
       </p>
     </WindowFrame>
 

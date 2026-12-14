@@ -7,7 +7,7 @@ const links = [
   { to: '/video-entries', label: 'YouTube' },
   { to: '/game-entries', label: 'Games' },
   { to: '/legacy', label: 'Legacy' },
-  { to: '/honorable-mentions', label: 'Honorable mentions' },
+  { to: '/honorable-mentions', label: 'Honorable Mentions' },
   { to: '/modern-horror', label: 'Modern Horror' },
   { to: '/memories', label: 'Your Memories' },
   { to: '/sources', label: 'Sources' },
