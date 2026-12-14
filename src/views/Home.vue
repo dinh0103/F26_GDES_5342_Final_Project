@@ -17,14 +17,14 @@ const videos = [
   },
   {
     title: 'Slender Man',
-    category: 'Intentional Horror',
+    category: 'Video Game',
     image: slenderman,
     alt: 'Slender Man image',
     link: 'https://youtu.be/agqLu2vuO4I?si=2tsdPcoGXqlccKC-',
   },
   {
     title: "Don't Hug Me I'm Scared",
-    category: 'Unsettling',
+    category: 'Short Series',
     image: dhmis,
     alt: "Screenshot from Don't Hug Me I'm Scared",
     link: 'https://youtu.be/9C_HReR_McQ?si=9S8jGYNMJsK0VhNE',
@@ -48,12 +48,12 @@ function prev() {
     <WindowFrame title="welcome.txt">
       <h2>Welcome to my website!</h2>
       <p>
-        When I was a kid, I was obsessed with the creepy videos that floated around the internet. Some were made by people who just wanted to scare you, and some were just regular videos that somehow turned into something else once everyone started talking about them. I knew I should probably click away, but I never did.
+        When I was a kid I watched a lot of creepy stuff online. Weird videos, strange games, the kind of thing people would pass around and talk about. Some of it was made to be scary, and some of it was just normal stuff that got weird once people started making up stories about it.
       </p>
+
       <p>
-        I was fascinated and scared at the same time, and honestly, I still get creeped out by some videos from back then. So this is my little archive of the strange side of early YouTube: the videos that were creepy by accident, the ones made to disturb on purpose, and the mysteries that grew around them.
+        I watched way more of it than I probably should have, and some of it still creeps me out a little. So I made this site to keep track of some of them with mini dives into each! (especially since my memory sucks)
       </p>
-      <p>Any videos you remember being scared of or creeped out by?</p>
     </WindowFrame>
 
     <WindowFrame title="featured_videos">
@@ -78,10 +78,22 @@ function prev() {
 
 <style scoped>
 .home-layout {
-  display: grid;
-  grid-template-columns: 1fr;
-  gap: 0 1.5rem;
-  align-items: start;
+  display: flex;
+  flex-direction: column;
+}
+
+@media (min-width: 600px) {
+  .home-layout {
+    flex-direction: row;
+    align-items: flex-start;
+    gap: 1.5rem;
+  }
+  .home-layout > :first-child {
+    width: 60%;
+  }
+  .home-layout > :last-child {
+    width: 38%;
+  }
 }
 
 .controls {
@@ -107,16 +119,10 @@ button {
   cursor: pointer;
 }
 button:hover {
-  background: var(--cream);
+  background: var(--pink);
 }
 button:active {
   box-shadow: none;
   transform: translate(3px, 3px);
-}
-
-@media (min-width: 700px) {
-  .home-layout {
-    grid-template-columns: 1.6fr 1fr;
-  }
 }
 </style>

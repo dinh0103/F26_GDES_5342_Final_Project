@@ -9,7 +9,7 @@ import scary1 from '@/assets/scary1.jpg'
 
 <template>
 
-  <WindowFrame title="the_beginning.txt">
+  <WindowFrame title="the_beginning">
     <h3>The Early YouTube Era</h3>
     <p>
       YouTube started in 2005, created by three former PayPal employees. The first video
@@ -37,7 +37,7 @@ import scary1 from '@/assets/scary1.jpg'
     </p>
   </WindowFrame>
 
-  <WindowFrame title="why_does_it_feel_creepy.txt">
+  <WindowFrame title="why_does_it_feel_creepy">
     <h3>Why Does It Feel Creepy?</h3>
     <p>
       A big part of the answer is the uncanny valley, an idea from Japanese roboticist
@@ -75,14 +75,14 @@ import scary1 from '@/assets/scary1.jpg'
       feel creepy once something about it doesn't match what we expect.
     </p>
   </WindowFrame>
+
 </template>
 
 <style scoped>
 .image-row {
-  display: grid;
-  grid-template-columns: 1fr;
+  display: flex;
+  flex-direction: column;
   gap: 1rem;
-  align-items: start;
 }
 
 .row-item :deep(.spoiler-body) {
@@ -98,7 +98,11 @@ import scary1 from '@/assets/scary1.jpg'
 
 @media (min-width: 700px) {
   .image-row {
-    grid-template-columns: 1fr 1fr;
+    flex-direction: row;
+    align-items: flex-start;
+  }
+  .row-item {
+    width: 50%;
   }
 }
 </style>

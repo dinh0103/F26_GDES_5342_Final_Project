@@ -5,22 +5,19 @@ import SiteNav from './components/SiteNav.vue'
 <template>
   <div class="page">
     <header class="site-header">
-      <h1>Early Strange Side of Youtube</h1>
-      <p class="tagline">description of something about early creepy youtube</p>
+      <h1>Nostalgic Early Creepy Things on the Web</h1>
+      <p class="tagline">a mini archive of creepy things that stuck to me growing up</p>
     </header>
 
-    <SiteNav />
-
-    <main>
-      <RouterView />
-    </main>
+    <div class="layout">
+      <SiteNav />
+      <main>
+        <RouterView />
+      </main>
+    </div>
 
     <footer class="site-footer">
-
+      <p></p>
     </footer>
   </div>
 </template>
-
-<script scoped>
-
-</script>

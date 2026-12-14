@@ -1,38 +1,46 @@
 <script setup>
+import WindowFrame from './WindowFrame.vue'
+
 const links = [
   { to: '/', label: 'Home' },
-  { to: '/beginning', label: 'The Beginning' },
-  { to: '/videos', label: 'The Videos' },
-  { to: '/mysteries', label: 'The Mysteries' },
-  { to: '/legacy', label: 'The Legacy' },
+  { to: '/beginning', label: 'Beginning' },
+  { to: '/video-entries', label: 'YouTube' },
+  { to: '/game-entries', label: 'Games' },
+  { to: '/legacy', label: 'Legacy' },
+  { to: '/honorable-mentions', label: 'Honorable mentions' },
+  { to: '/modern-horror', label: 'Modern Horror' },
+  { to: '/memories', label: 'Your Memories' },
+  { to: '/sources', label: 'Sources' },
 ]
 </script>
 
 <template>
   <nav class="site-nav" aria-label="Main">
-    <RouterLink v-for="link in links" :key="link.to" :to="link.to">
-      {{ link.label }}
-    </RouterLink>
+    <WindowFrame title="menu">
+      <RouterLink v-for="link in links" :key="link.to" :to="link.to">
+        <span class="label">{{ link.label }}</span>
+      </RouterLink>
+    </WindowFrame>
   </nav>
 </template>
 
 <style scoped>
-.site-nav {
-  display: flex;
-  flex-wrap: wrap;
-  justify-content: center;
-  gap: 0.5rem;
-  margin: 1rem 0 1.5rem;
+.site-nav :deep(.content) {
+  padding: 0.5rem;
 }
 a {
+  display: flex;
+  align-items: flex-start;
+  gap: 0.4rem;
   font-family: var(--font-pixel);
   font-size: 1.3rem;
-  padding: 0.15rem 0.9rem;
-  background: var(--cream);
+  line-height: 1.2;
+  padding: 0.25rem 0.4rem;
   color: var(--ink);
   text-decoration: none;
-  border: 2px solid var(--ink);
-  box-shadow: 3px 3px 0 var(--ink);
+}
+.icon {
+  flex-shrink: 0;
 }
 a:hover {
   background: var(--pink);
@@ -40,7 +48,5 @@ a:hover {
 a.router-link-exact-active {
   background: var(--teal);
   color: var(--cream);
-  box-shadow: none;
-  transform: translate(3px, 3px);
 }
 </style>
